@@ -6,7 +6,8 @@ Se conecta al back-end Spring Boot mediante `GET/POST /api/reservas`.
 ## Ejecutar
 ```bash
 npm install
-npm run dev        # http://localhost:5173 (el back-end debe estar en el puerto 8081)```
+npm run dev        # http://localhost:5173 (el back-end debe estar en el puerto 8081)
+```
 
 ## Estructura
 - `src/components/`: Navbar, Alerta, CampoFormulario, TarjetaReserva, ListaReservas
